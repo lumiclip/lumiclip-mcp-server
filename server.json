@@ -6,12 +6,12 @@
     "url": "https://github.com/lumiclip/lumiclip-mcp-server",
     "source": "github"
   },
-  "version": "3.0.0",
+  "version": "3.3.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@lumiclip/mcp-server",
-      "version": "3.0.0",
+      "version": "3.3.0",
       "transport": {
         "type": "stdio"
       },
@@ -24,6 +24,12 @@
           "name": "LUMICLIP_API_KEY"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lumiclip.ai/mcp"
     }
   ]
 }
