@@ -4,7 +4,7 @@ Turn long videos into short clips — from Claude, Cursor, or any AI assistant t
 
 Give it a YouTube link. It finds the best moments, reframes for vertical video (9:16), adds subtitles, and returns download-ready clips.
 
-[![smithery badge](https://smithery.ai/badge/lumiclip/lumiclip)](https://smithery.ai/servers/lumiclip/lumiclip) [![Lumiclip MCP server](https://glama.ai/mcp/servers/lumiclip/lumiclip-mcp-server/badges/card.svg)](https://glama.ai/mcp/servers/lumiclip/lumiclip-mcp-server)
+[![Lumiclip MCP server](https://glama.ai/mcp/servers/lumiclip/lumiclip-mcp-server/badges/card.svg)](https://glama.ai/mcp/servers/lumiclip/lumiclip-mcp-server)
 
 ## Quick Start
 
@@ -38,12 +38,6 @@ Add to your config file — `claude_desktop_config.json` for Claude, `.cursor/mc
 ### Cursor Directory
 
 [Install in Cursor](https://cursor.directory/plugins/mcp-lumiclip)
-
-### Smithery
-
-```bash
-npx @smithery/cli mcp add lumiclip/lumiclip
-```
 
 ### Remote (Streamable HTTP)
 
