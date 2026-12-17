@@ -4,6 +4,8 @@ Turn long videos into short clips — from Claude, Cursor, or any AI assistant t
 
 Give it a YouTube link. It finds the best moments, reframes for vertical video (9:16), adds subtitles, and returns download-ready clips.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lumiclip-lumiclip-mcp-server-f94e5d48/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lumiclip-lumiclip-mcp-server-f94e5d48)
+
 [![Lumiclip MCP server](https://glama.ai/mcp/servers/lumiclip/lumiclip-mcp-server/badges/card.svg)](https://glama.ai/mcp/servers/lumiclip/lumiclip-mcp-server)
 
 ## Quick Start
